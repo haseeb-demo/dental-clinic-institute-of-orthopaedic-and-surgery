@@ -1,0 +1,9 @@
+# /DENTAL CLINIC INSTITUTE OF ORTHOPAEDIC AND SURGERY/
+
+Canonical Origin: https://haseeb-demo.github.io/dental-clinic-institute-of-orthopaedic-and-surgery
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dental-clinic-institute-of-orthopaedic-and-surgery/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dental-clinic-institute-of-orthopaedic-and-surgery/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dental-clinic-institute-of-orthopaedic-and-surgery/robots.txt): Crawler rules and permissions.
